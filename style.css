@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #050505; /* Deepest Black */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- Background Tech Decorations --- */
+/* These simulate the "chips" in the corners of your image */
+.tech-chip {
+    position: absolute;
+    width: 60px;
+    height: 30px;
+    background: #0f0f0f;
+    border: 1px solid #222;
+    border-radius: 4px;
+}
+.tech-chip::after {
+    /* Little glowing dot */
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 5px #fff;
+}
+
+.top-left { top: 20px; left: 20px; border-left: none; }
+.top-left::after { right: -10px; top: 50%; transform: translateY(-50%); }
+
+.top-right { top: 20px; right: 20px; border-right: none; }
+.top-right::after { left: -10px; top: 50%; transform: translateY(-50%); }
+
+.bottom-left { bottom: 20px; left: 20px; border-left: none; }
+.bottom-left::after { right: -10px; top: 50%; transform: translateY(-50%); }
+
+.bottom-right { bottom: 20px; right: 20px; border-right: none; }
+.bottom-right::after { left: -10px; top: 50%; transform: translateY(-50%); }
+
+
+/* --- Login Card --- */
+.login-container {
+    background-color: #0f0f0f; /* Slightly lighter than body */
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #1a1a1a;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* Logo */
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 24px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+    border: 1px solid #333;
+}
+
+/* Typography */
+.title {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.subtitle a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.subtitle a:hover {
+    text-decoration: underline;
+}
+
+/* Form Inputs */
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    background-color: #080808; /* Very dark input bg */
+    border: 1px solid #222;
+    padding: 14px 14px 14px 45px; /* Padding left for icon */
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #007bff;
+}
+
+.input-group input::placeholder {
+    color: #444;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    background-color: #007bff; /* Bright tech blue */
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #0062cc;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+    color: #555;
+    font-size: 12px;
+}
+
+.divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: #222;
+}
+
+.divider span {
+    padding: 0 10px;
+}
+
+/* Social Buttons */
+.social-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.social-btn {
+    flex: 1;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 18px;
+    transition: background 0.3s, transform 0.1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-btn:hover {
+    background-color: #252525;
+}
+
+.social-btn.google i {
+    background: linear-gradient(to right, #EA4335, #FBBC05, #34A853, #4285F4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
